@@ -12,10 +12,10 @@ To use a specific combination of Python see the following table of available ima
 <!-- TAGS_START -->
 | Tag                      | Python version | Distro        |
 | ------------------------ | -------------- | ------------- |
-| `3.15.2-slim-trixie`     | 3.15.2         | trixie        |
-| `3.15.2-slim-bookworm`   | 3.15.2         | bookworm      |
-| `3.14.10-slim-trixie`    | 3.14.10        | trixie        |
-| `3.14.10-slim-bookworm`  | 3.14.10        | bookworm      |
+| `3.15.3-slim-trixie`     | 3.15.3         | trixie        |
+| `3.15.3-slim-bookworm`   | 3.15.3         | bookworm      |
+| `3.14.11-slim-trixie`    | 3.14.11        | trixie        |
+| `3.14.11-slim-bookworm`  | 3.14.11        | bookworm      |
 | `3.13.18-slim-trixie`    | 3.13.18        | trixie        |
 | `3.13.18-slim-bookworm`  | 3.13.18        | bookworm      |
 | `3.12.16-slim-trixie`    | 3.12.16        | trixie        |
